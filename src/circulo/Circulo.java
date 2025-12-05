@@ -6,7 +6,8 @@ package circulo;
 
 /**
  *
- * @author 6DAWT
+ * @author irene
+ * @version 12/5/2030
  */
 public class Circulo {
 
